@@ -1,4 +1,4 @@
-![Dashboard](screenshots/dashboard.png) and ![Dashboard 2](screenshots/dashboard2.png).# Blinkit Sales Analysis
+
 
 **Student:** Pradeepa Venkatachalam | **Tool used:** Python (Google Colab — Pandas, NumPy, Matplotlib, Seaborn)
 
