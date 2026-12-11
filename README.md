@@ -22,7 +22,7 @@ This project analyzes Blinkit grocery sales, product performance, customer ratin
 - **Average Rating** = Mean of `Rating` across all records (`3.97` out of 5.0)
 
 ## 5. Dashboard preview
-![Dashboard](screenshots/dashboard.png) and ![Dashboard 2](screenshots/dashboard2.png).
+![Dashboard](screenshots/dashboard.png)  ![Dashboard 2](screenshots/dashboard2.png)
 
 ## 6. Key findings
 1. **Low Fat products dominate total revenue:** `Low Fat` items generated `$776,319.69` (`64.60%` of total sales across 5,517 records), while `Regular` items generated `$425,361.80` (`35.40%` across 3,006 records), with both segments averaging a `3.97` rating.
